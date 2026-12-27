@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dang Right Studio | Minh Dang</title>
+  <meta name="description" content="Play Color Retriever, Searching Souffle and Moonyard Merge from Minh Dang’s independent game studio.">
+  <link rel="canonical" href="https://mdang.it/dang-right-studio/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&amp;family=Barlow+Condensed:wght@700;800&amp;display=swap">
+  <style>
+    *{box-sizing:border-box}
+    :root{--ink:#181816;--paper:#fffdf5}
+    body{background:var(--paper);color:var(--ink);margin:0;font:1.1rem/1.5 Georgia,serif}
+    main{max-width:72rem;margin:auto;padding:0 clamp(1.25rem,4.25vw,3rem) 2rem}
+    a{color:inherit;text-underline-offset:.23em}
+    a:focus-visible{outline:3px solid #956027;outline-offset:5px}
+    nav,footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.65rem;padding:1rem 0;font:700 1rem/1.4 system-ui,sans-serif}
+    nav{border-bottom:5px double}
+    nav a{text-decoration:none}
+    nav a:hover{text-decoration:underline}
+    header{text-align:center;padding:clamp(2rem,5vw,4.5rem) 0 clamp(2rem,4vw,3.5rem)}
+    h1{font:normal clamp(3rem,11.3vw,8.2rem)/1 Bangers,Impact,'Arial Narrow',sans-serif;letter-spacing:.012em;margin:0;transform:rotate(-2deg)}
+    h1 span{white-space:nowrap}
+    header p{margin:1.25rem auto 1.6rem;font-size:clamp(1.15rem,2vw,1.55rem);text-wrap:balance}
+    .play{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;padding:.65rem 1.8rem .78rem;box-shadow:3px 3px var(--paper),5px 5px var(--ink);border:2px solid var(--ink);font:800 1.4rem/1.1 'Barlow Condensed',system-ui,sans-serif;letter-spacing:.02em;text-transform:uppercase}
+    .play:hover{background:var(--paper);color:var(--ink)}
+    section{border-block:3px solid;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:1.75rem 0}
+    article{padding:0 clamp(1rem,2vw,1.6rem);border-left:1px solid}
+    article:first-child{border:0;padding-left:0}
+    article:last-child{padding-right:0}
+    h2{font:800 clamp(1.9rem,3.25vw,2.4rem)/1.05 'Barlow Condensed',Impact,sans-serif;letter-spacing:-.015em;margin:.35rem 0 .6rem}
+    article p{margin:0}
+    .genre{font:700 .9rem/1.35 'Barlow Condensed',system-ui,sans-serif;text-transform:uppercase;letter-spacing:.13em}
+    footer{font-size:.95rem;font-weight:500}
+    @media(max-width:46rem){
+      section{display:block;padding:0}
+      article,article:first-child{padding:1.4rem 0;border:0}
+      article+article{border-top:1px solid}
+      h1{font-size:clamp(3.8rem,15vw,6rem)}
+      nav,footer{font-size:.9rem}
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Site"><a href="/">Minh Dang</a><a href="/portfolio/">Game PM Portfolio</a></nav>
+    <header>
+      <h1><span>Dang Right</span> Studio</h1>
+      <p>I’m Minh. I make puzzle games inspired by my golden retriever, Souffle.</p>
+      <a class="play" href="https://dang-right-studio.balmybun136.chatgpt.site/">Play the games</a>
+    </header>
+    <section aria-label="The games">
+      <article><p class="genre">Color puzzle</p><h2>Color Retriever</h2><p>Pick a retriever to collect matching colors. Each run opens up a new part of the board.</p></article>
+      <article><p class="genre">Hidden objects</p><h2>Searching Souffle</h2><p>Search the house for the items on your list. Look closely. Sometimes only a corner peeks out.</p></article>
+      <article><p class="genre">Merge puzzle</p><h2>Moonyard Merge</h2><p>Merge scraps into building materials and help Sandy and Loki turn an old farm into a playground.</p></article>
+    </section>
+    <footer><a href="/#work">Back to selected projects</a><a href="mailto:mddang92@gmail.com">Get in touch</a></footer>
+  </main>
+</body>
+</html>
