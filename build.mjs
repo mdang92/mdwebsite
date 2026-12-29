@@ -6,14 +6,18 @@ import { strict as assert } from 'node:assert';
 
 const source = fileURLToPath(new URL('./pages/', import.meta.url));
 const pages = ['portfolio', 'dang-right-studio'];
+const studioLink = '<a class="tlink" href="/dang-right-studio/">Dang Right Studio</a>';
+const playLink = '<a class="tlink" href="https://dang-right-studio.balmybun136.chatgpt.site/" target="_blank" rel="noopener" aria-label="Play games at Dang Right Studio">Play the games ↗</a>';
 const links = '<div id="md-project-links" style="display:flex;gap:.65rem 1.65rem;flex-wrap:wrap;align-items:center;margin:0 0 2rem">'
   + '<a class="tlink" href="/portfolio/">Game PM Portfolio</a>'
-  + '<a class="tlink" href="/dang-right-studio/">Dang Right Studio</a></div>';
+  + studioLink + playLink + '</div>';
 
 function addLinks(html) {
   if (html.includes('id="md-project-links"')) {
     for (const page of pages) assert(html.includes('href="/' + page + '/"'), 'Check existing links');
-    return html;
+    if (html.includes(playLink)) return html;
+    assert(html.includes(studioLink), 'Check the studio link before updating it');
+    return html.replace(studioLink, studioLink + playLink);
   }
   const heading = /<h2\b[^>]*>\s*Selected projects\s*<\/h2>\s*<p\b[^>]*>[^<]*<\/p>(?=\s*<div\s+class=["']projects["'])/gi;
   const matches = html.match(heading);
